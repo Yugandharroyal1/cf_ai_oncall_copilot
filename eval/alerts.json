@@ -1,0 +1,177 @@
+[
+ {
+  "id": "a01",
+  "expected": "dns",
+  "alert": "dig api.example.com returns SERVFAIL from all resolvers since 09:14 UTC"
+ },
+ {
+  "id": "a02",
+  "expected": "dns",
+  "alert": "Users report 'site can't be reached' for shop.example.com; NXDOMAIN in browser"
+ },
+ {
+  "id": "a03",
+  "expected": "dns",
+  "alert": "Our nameserver delegation looks broken after registrar change, domain not resolving"
+ },
+ {
+  "id": "a04",
+  "expected": "dns",
+  "alert": "Customers in EU get the old IP for app.example.com hours after the record change"
+ },
+ {
+  "id": "a05",
+  "expected": "dns",
+  "alert": "Health checks fail with 'could not resolve host' for payments.internal"
+ },
+ {
+  "id": "a06",
+  "expected": "tls",
+  "alert": "Certificate for login.example.com expired 20 minutes ago, browsers show warnings"
+ },
+ {
+  "id": "a07",
+  "expected": "tls",
+  "alert": "Clients failing with SSL handshake errors after we rotated the cert"
+ },
+ {
+  "id": "a08",
+  "expected": "tls",
+  "alert": "Error 526 invalid SSL certificate on origin for api.example.com"
+ },
+ {
+  "id": "a09",
+  "expected": "tls",
+  "alert": "Mobile app can't connect: TLS protocol version mismatch with the edge"
+ },
+ {
+  "id": "a10",
+  "expected": "tls",
+  "alert": "Browsers show NET::ERR_CERT_COMMON_NAME_INVALID on www.example.com"
+ },
+ {
+  "id": "a11",
+  "expected": "http_5xx",
+  "alert": "HTTP 502 rate jumped to 8% on api.example.com in IAD and ORD since 14:02 UTC"
+ },
+ {
+  "id": "a12",
+  "expected": "http_5xx",
+  "alert": "Checkout page returning 503 Service Unavailable for 30% of users"
+ },
+ {
+  "id": "a13",
+  "expected": "http_5xx",
+  "alert": "Spike of 504 gateway timeouts from the origin after the 3pm deploy"
+ },
+ {
+  "id": "a14",
+  "expected": "http_5xx",
+  "alert": "Error budget burning fast: internal server errors on /orders endpoint"
+ },
+ {
+  "id": "a15",
+  "expected": "http_5xx",
+  "alert": "Load balancer reports 5xx responses climbing on the search service"
+ },
+ {
+  "id": "a16",
+  "expected": "latency",
+  "alert": "p99 latency on /api/search went from 200ms to 2.5s in the last hour"
+ },
+ {
+  "id": "a17",
+  "expected": "latency",
+  "alert": "Users say pages take 9 seconds to load since this morning"
+ },
+ {
+  "id": "a18",
+  "expected": "latency",
+  "alert": "Response times degraded across the board after enabling the new middleware"
+ },
+ {
+  "id": "a19",
+  "expected": "latency",
+  "alert": "Requests to the payments API are timing out intermittently"
+ },
+ {
+  "id": "a20",
+  "expected": "latency",
+  "alert": "Dashboard shows TTFB tripled in APAC regions"
+ },
+ {
+  "id": "a21",
+  "expected": "bgp",
+  "alert": "BGP session with transit provider flapping every few minutes"
+ },
+ {
+  "id": "a22",
+  "expected": "bgp",
+  "alert": "Possible route leak: our prefix 203.0.113.0/24 announced by an unknown ASN"
+ },
+ {
+  "id": "a23",
+  "expected": "bgp",
+  "alert": "Traffic from Asia suddenly routed through Europe, peering link looks down"
+ },
+ {
+  "id": "a24",
+  "expected": "bgp",
+  "alert": "Customers on one ISP can't reach us at all, other networks are fine, routing issue suspected"
+ },
+ {
+  "id": "a25",
+  "expected": "bgp",
+  "alert": "Prefix withdrawn unexpectedly from upstream, reachability dropped"
+ },
+ {
+  "id": "a26",
+  "expected": "resource",
+  "alert": "Pods getting OOMKilled repeatedly on the worker deployment"
+ },
+ {
+  "id": "a27",
+  "expected": "resource",
+  "alert": "CPU pinned at 100% on db-primary since the batch job started"
+ },
+ {
+  "id": "a28",
+  "expected": "resource",
+  "alert": "Disk usage on log server hit 98%, writes starting to fail"
+ },
+ {
+  "id": "a29",
+  "expected": "resource",
+  "alert": "Node load average above 40, containers being throttled"
+ },
+ {
+  "id": "a30",
+  "expected": "resource",
+  "alert": "Memory leak suspected: API container RAM grows until restart"
+ },
+ {
+  "id": "a31",
+  "expected": "general",
+  "alert": "Customer support says several users can't upload profile pictures"
+ },
+ {
+  "id": "a32",
+  "expected": "general",
+  "alert": "Marketing email links are going to the wrong landing page"
+ },
+ {
+  "id": "a33",
+  "expected": "general",
+  "alert": "Feature flag for new checkout enabled for everyone by mistake"
+ },
+ {
+  "id": "a34",
+  "expected": "general",
+  "alert": "Analytics numbers dropped to zero for the last two hours"
+ },
+ {
+  "id": "a35",
+  "expected": "general",
+  "alert": "Users report being logged out randomly"
+ }
+]
