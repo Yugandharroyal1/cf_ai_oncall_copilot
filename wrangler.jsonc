@@ -1,0 +1,26 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "oncall-copilot",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+
+  // Chat UI (served as static assets, Pages-style)
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+
+  // LLM: Llama 3.3 on Workers AI
+  "ai": { "binding": "AI" },
+
+  // Memory / state: one Durable Object per incident
+  "durable_objects": {
+    "bindings": [{ "name": "INCIDENT", "class_name": "IncidentMemory" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["IncidentMemory"] }],
+
+  // Workflow / coordination: multi-step triage pipeline
+  "workflows": [
+    { "name": "triage-workflow", "binding": "TRIAGE", "class_name": "TriageWorkflow" }
+  ],
+
+  "observability": { "enabled": true }
+}
